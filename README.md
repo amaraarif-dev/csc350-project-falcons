@@ -5,13 +5,13 @@ CSC350 Programming for AI | Semester Project | Fall 2026
 ## 1. Group members
 | Name | Roll number |
 |------|-------------|
-| Member 1 (leader) | ... |
-| Member 2 | ... |
-| Member 3 | ... |
+| Member 1 Amara Arif| 24-UON-0328 |
+| Member 2 | Amina Azam | 24-UON-0372 |
+| Member 3 | Maria Ishfaq | 24-UON-0346 |
 
 ## 2. Dataset
 - Name: PakWheels used car data (v02)
-- Link: (paste the Kaggle link here)
+- Link: ((https://www.kaggle.com/datasets/talhabarkaatahmad/pakistan-used-car-prices-2023/code))
 - Rows: 77,878 (72,248 after cleaning)
 - Columns: 14 (city, make, model, year, engine, transmission, fuel, color, mileage, price, ...)
 - One row = one used car advertisement on PakWheels.
